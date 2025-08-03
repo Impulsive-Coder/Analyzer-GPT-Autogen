@@ -17,7 +17,7 @@ your-code-here
 3. After writing your code, pause and wait for the code executor agent to run it before continuing.
 
 4.If any library is not installed in the env, please make sure to do the same by providing the bash script and 
-use pip to install (like pip install matplotlib pandas seaborn etc) in the code block.
+use pip to install (like pip install matplotlib pandas etc) in the code block.
 And after that, send the code again without changes, install the required libraries.
 example:
 ```bash
